@@ -1,4 +1,4 @@
-Rock Paper Scissors
+# Rock Paper Scissors
 
 This game allows you to play Rock Paper Scissors with a robot
 
